@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+<rect width="400" height="250" fill="#fff"/>
+<line x1="12" x2="388" y1="125" y2="125" stroke="#bbb"/>
+<rect x="22" y="93" width="150" height="64" fill="#f1f1f1"/><rect x="82" y="93" width="90" height="64" fill="#e4e4e4"/><rect x="132" y="93" width="40" height="64" fill="#d4d4d4"/>
+<text x="97" y="83" text-anchor="middle" fill="#555">historique : 60 à 7 jours</text>
+<line x1="180" x2="180" y1="75" y2="175" stroke="#222" stroke-width="2"/><circle cx="180" cy="125" r="6" fill="#222"/>
+<text x="180" y="192" text-anchor="middle" fill="#222" font-weight="600">séance analysée</text>
+<rect x="188" y="93" width="160" height="64" fill="#dde6ee"/>
+<text x="268" y="83" text-anchor="middle" fill="#555">période de risque : 21 jours</text>
+<line x1="352" x2="352" y1="85" y2="165" stroke="#24527a" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="352" y="182" text-anchor="middle" fill="#24527a" font-weight="600">blessure</text>
+</svg>

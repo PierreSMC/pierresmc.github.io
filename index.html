@@ -3,10 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pierre Richer · Data scientist esport et sport</title>
+<title>Pierre Richer, data scientist esport et sport</title>
 <meta name="description" content="Portfolio de Pierre Richer, data scientist esport et sport : assistant de draft League of Legends, prédiction des blessures, tableaux de bord épidémiologiques, données de tracking football.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,118 +15,97 @@
   <ul>
     <li><a href="#projets">Projets</a></li>
     <li><a href="autres-projets.html">Autres projets</a></li>
-    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#parcours">Parcours</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </header>
 
 <div class="hero">
   <h1>Pierre Richer</h1>
-  <p class="role">Data scientist · esport et sport</p>
-  <p class="bio">Je construis des modèles qui aident à décider au bon moment : quel champion choisir pendant une draft, quel coureur risque de se blesser, comment rendre un suivi épidémiologique automatique. Du jeu de données brut jusqu'à l'outil utilisé par de vraies personnes.</p>
-  <div class="links">
-    <a href="mailto:pierre.richer05@gmail.com">E-mail</a>
-    <a href="https://github.com/PierreSMC">GitHub</a>
-    <!-- À ajouter : <a href="URL_LINKEDIN">LinkedIn</a> et <a href="cv.pdf">CV (PDF)</a> -->
-  </div>
+  <p class="role">Data scientist, esport et sport</p>
+  <p class="bio">Je construis des modèles qui aident à prendre une décision au bon moment : quel champion choisir pendant une draft, quel coureur risque de se blesser, où se blessent les pratiquants d'un sport. Diplômé du master Sciences du numérique et du sport (Data DigiSport) à Rennes.</p>
+  <p class="links"><a href="mailto:pierre.richer05@gmail.com">E-mail</a><a href="https://github.com/PierreSMC">GitHub</a></p>
 </div>
 
-<section id="projets" style="padding-top:24px">
-  <div class="sec-head"><span class="num">01</span><h2>Projets</h2></div>
+<section id="projets">
+  <h2>Projets</h2>
 
-  <!-- Projet vedette -->
-  <article class="feature">
-    <figure style="margin:0">
-      <div class="frame" style="padding:8px;background:#0e1420"><img src="images/draft-grille.png" alt="L'application : la draft en cours à gauche, les champions conseillés classés par chances de victoire à droite" style="border-radius:4px"></div>
-      <figcaption>L'application pendant une vraie sélection : les champions conseillés, classés par chances de victoire, avec ce qui pèse dans le score (synergie, contre, méta).</figcaption>
-    </figure>
+  <article class="project">
+    <a class="thumb" href="projets/assistant-draft.html"><img src="images/draft-grille.png" alt="L'application de conseil de draft pendant une sélection de champions"></a>
     <div>
-      <p class="meta"><span class="badge">Bêta · 100 utilisateurs</span>Projet personnel · 2026</p>
-      <h3>Assistant de draft League of Legends</h3>
-      <p class="question" style="margin-bottom:12px">Quel champion maximise mes chances de gagner, à moi, à ce moment précis de la draft ?</p>
-      <div class="key"><b>+3 pts</b><span>de taux de victoire pour les joueurs qui suivent les conseils (mesure provisoire, calcul final en cours)</span></div>
-      <p style="font-size:15px;color:var(--soft)">Un modèle entraîné sur 12,25 millions de parties classées, qui prédit à chacun des 10 picks en tenant compte de l'historique du joueur, des synergies et des picks encore inconnus.</p>
-      <ul class="tags"><li>Python</li><li>DuckDB</li><li>CatBoost</li><li>PyTorch</li><li>API Riot</li></ul>
-      <a class="more" href="projets/assistant-draft.html">Lire l'étude de cas →</a>
+      <h3><a href="projets/assistant-draft.html">Assistant de draft League of Legends</a></h3>
+      <p class="meta">Projet personnel, 2026. Bêta auprès de 100 joueurs.</p>
+      <p>Pendant la sélection des champions, l'outil classe chaque champion possible selon les chances de victoire du joueur, en tenant compte de son historique, des synergies et des picks encore inconnus. Entraîné sur 12,25 millions de parties classées. Les joueurs qui suivent ses conseils gagnent <b>3 points de taux de victoire</b> de plus (mesure provisoire).</p>
+      <p class="tools">Python, DuckDB, CatBoost, PyTorch, API Riot</p>
+      <a href="projets/assistant-draft.html">Lire l'étude de cas</a>
     </div>
   </article>
 
-  <div class="cards">
-    <a class="card" href="projets/prediction-blessures.html">
-      <div class="thumb">
-        <svg class="chart" viewBox="0 0 400 250" role="img" aria-label="Schéma : historique de 7 à 60 jours, séance analysée, période de danger de 21 jours avant la blessure">
-          <line class="axis" x1="12" x2="388" y1="125" y2="125"/>
-          <rect x="22" y="93" width="150" height="64" rx="4" fill="#f3f1ec"/><rect x="82" y="93" width="90" height="64" rx="4" fill="#e9e6df"/><rect x="132" y="93" width="40" height="64" rx="4" fill="#dcd8cf"/>
-          <text x="97" y="83" text-anchor="middle">historique : 60 à 7 jours</text>
-          <line x1="180" x2="180" y1="75" y2="175" stroke="#1d1d1b" stroke-width="2"/><circle cx="180" cy="125" r="6" fill="#1d1d1b"/>
-          <text class="lab" x="180" y="191" text-anchor="middle">séance analysée</text>
-          <rect x="188" y="93" width="160" height="64" rx="4" fill="#dfe8e4"/>
-          <text x="268" y="83" text-anchor="middle">danger : 21 jours</text>
-          <line x1="352" x2="352" y1="85" y2="165" stroke="#2f5d50" stroke-width="2" stroke-dasharray="4 3"/>
-          <text class="lab" x="352" y="181" text-anchor="middle" style="fill:#2f5d50">blessure</text>
-        </svg>
-      </div>
-      <p class="meta"><span class="badge">Mise en production début 2027</span>Decathlon Sportslab · 2026</p>
-      <h3>Prédire les blessures en course à pied</h3>
-      <p>Prévenir un coureur 21 jours avant une blessure de surmenage, d'après sa charge, son intensité et ses douleurs.</p>
-      <span class="num">5 M<small>d'activités réelles analysées</small></span>
-    </a>
+  <article class="project">
+    <a class="thumb" href="projets/prediction-blessures.html"><img src="images/blessures-cadrage.svg" alt="Schéma : historique d'entraînement, séance analysée, puis période de 21 jours avant une blessure"></a>
+    <div>
+      <h3><a href="projets/prediction-blessures.html">Prédire les blessures en course à pied</a></h3>
+      <p class="meta">Decathlon Sportslab, stage de fin d'études, 2026. Mise en production début 2027.</p>
+      <p>Un modèle qui lit l'historique d'un coureur (charge, intensité, douleurs déclarées) pour le prévenir avant une blessure de surmenage. Construit sur <b>5 millions d'activités</b> réelles d'une application de course à pied.</p>
+      <p class="tools">Python, Databricks, CatBoost, Optuna, SHAP, MLflow</p>
+      <a href="projets/prediction-blessures.html">Lire l'étude de cas</a>
+    </div>
+  </article>
 
-    <a class="card" href="projets/dashboard-traumato.html">
-      <div class="thumb"><img src="images/traumato-generateur.png" alt="Le générateur : choix de l'étude et import du fichier de données" loading="lazy" style="object-fit:cover;object-position:center top"></div>
-      <p class="meta"><span class="badge">En ligne</span>Decathlon Sportslab · 2026</p>
-      <h3>Tableaux de bord épidémiologiques automatiques</h3>
-      <p>Une application web qui génère le suivi des blessures de n'importe quel sport, sans travail manuel.</p>
-      <span class="num">3 mois<small>et plusieurs milliers d'euros économisés par sport</small></span>
-    </a>
+  <article class="project">
+    <a class="thumb" href="projets/dashboard-traumato.html"><img src="images/traumato-generateur.png" alt="Le générateur de tableaux de bord : choix de l'étude et import des données"></a>
+    <div>
+      <h3><a href="projets/dashboard-traumato.html">Tableaux de bord épidémiologiques automatiques</a></h3>
+      <p class="meta">Decathlon Sportslab, 2026. En ligne.</p>
+      <p>Une application web qui transforme un questionnaire de blessures en tableau de bord épidémiologique, pour n'importe quel sport. Elle remplace une étude qui coûtait <b>3 mois et plusieurs milliers d'euros</b> par sport.</p>
+      <p class="tools">Python, FastAPI, React</p>
+      <a href="projets/dashboard-traumato.html">Lire l'étude de cas</a>
+    </div>
+  </article>
 
-    <a class="card" href="projets/arbitres-vr.html">
-      <div class="thumb"><img src="images/arbitre-unity.png" alt="Prototype Unity : match de football rejoué en 2D vu du dessus" loading="lazy"></div>
-      <p class="meta"><span class="badge grey">Stage · Wak'a</span>Master 1 · 2025</p>
-      <h3>Rejouer un match depuis les yeux de l'arbitre</h3>
-      <p>Un match professionnel reconstitué à partir de données de tracking, pour entraîner la vision et le placement des arbitres.</p>
-      <span class="num">8 experts<small>dont le directeur de l'arbitrage français</small></span>
-    </a>
+  <article class="project">
+    <a class="thumb" href="projets/arbitres-vr.html"><img src="images/arbitre-unity.png" alt="Prototype Unity : un match rejoué en 2D vu du dessus"></a>
+    <div>
+      <h3><a href="projets/arbitres-vr.html">Rejouer un match pour former les arbitres</a></h3>
+      <p class="meta">Stage chez Wak'a, master 1, 2025.</p>
+      <p>Des matchs professionnels reconstitués à partir de données de tracking, pour qu'un arbitre revive une action et vérifie ce qu'il aurait vu. Prototype présenté à <b>8 experts</b>, dont le directeur de l'arbitrage français.</p>
+      <p class="tools">Python, Unity, données de tracking</p>
+      <a href="projets/arbitres-vr.html">Lire l'étude de cas</a>
+    </div>
+  </article>
 
-    <a class="card" href="projets/xpass.html">
-      <div class="thumb"><img src="images/xpass-joueurs.png" alt="Nuage de points : efficacité des passes contre probabilité de réussite, par joueur" loading="lazy" style="object-fit:contain;padding:6px"></div>
-      <p class="meta"><span class="badge grey">Projet universitaire</span>Master 2</p>
-      <h3>XPass : noter chaque passe possible</h3>
-      <p>Un équivalent des expected goals pour les passes : le risque et la valeur de chaque option, à chaque instant.</p>
-      <span class="num">10<small>options notées à chaque passe</small></span>
-    </a>
-  </div>
+  <article class="project">
+    <a class="thumb" href="projets/xpass.html"><img src="images/xpass-joueurs.png" alt="Efficacité des passes contre probabilité de réussite, par joueur" style="object-fit:contain"></a>
+    <div>
+      <h3><a href="projets/xpass.html">XPass : la valeur de chaque passe</a></h3>
+      <p class="meta">Projet universitaire, master 2.</p>
+      <p>L'équivalent des expected goals pour les passes : à chaque passe, les <b>10 options</b> possibles sont notées selon leur risque et leur valeur, à partir des données de tracking d'un France-Maroc.</p>
+      <p class="tools">Python, machine learning, Plotly</p>
+      <a href="projets/xpass.html">Lire l'étude de cas</a>
+    </div>
+  </article>
 
-  <p style="margin-top:36px"><a class="more" href="autres-projets.html">Voir les autres projets (universitaires et personnels) →</a></p>
+  <p style="margin-top:20px"><a href="autres-projets.html">Autres projets, universitaires et personnels</a></p>
 </section>
 
-<section id="apropos">
-  <div class="sec-head"><span class="num">02</span><h2>À propos</h2></div>
-  <div class="two">
-    <div>
-      <p>Je viens du sport et des données : master Sciences du numérique et du sport, spécialité Data DigiSport, à Rennes. J'ai terminé par un stage de data scientist au Sportslab de Decathlon, sur la prévention des blessures.</p>
-      <p>Ce qui m'intéresse : les décisions prises sous contrainte de temps (une draft, une passe, une alerte de blessure) et les modèles assez honnêtes pour qu'on leur fasse confiance. Je cherche en priorité un poste dans l'esport, et je reste ouvert au sport.</p>
-    </div>
-    <ul class="timeline">
-      <li><span class="when">2026 – aujourd'hui</span><b>Assistant de draft League of Legends</b><span>Projet personnel, bêta auprès de 100 joueurs.</span></li>
-      <li><span class="when">Avril – août 2026</span><b>Data scientist, Decathlon Sportslab</b><span>Stage de fin d'études : prédiction des blessures, générateur de tableaux de bord épidémiologiques.</span></li>
-      <li><span class="when">2025</span><b>Stage chez Wak'a, 6 semaines</b><span>Technologies immersives pour le sport : prototype pour les arbitres.</span></li>
-      <li><span class="when">2024 – 2026</span><b>Master Sciences du numérique et du sport</b><span>Spécialité Data DigiSport, Rennes.</span></li>
-    </ul>
-  </div>
+<section id="parcours">
+  <h2>Parcours</h2>
+  <ul class="cv">
+    <li><span class="when">Depuis 2026</span><div><b>Assistant de draft League of Legends</b><br><span>Projet personnel, bêta auprès de 100 joueurs.</span></div></li>
+    <li><span class="when">Avril à août 2026</span><div><b>Data scientist, Decathlon Sportslab</b><br><span>Stage de fin d'études : prédiction des blessures, générateur de tableaux de bord.</span></div></li>
+    <li><span class="when">2025</span><div><b>Stage chez Wak'a, 6 semaines</b><br><span>Technologies immersives pour le sport.</span></div></li>
+    <li><span class="when">2024 à 2026</span><div><b>Master Sciences du numérique et du sport</b><br><span>Spécialité Data DigiSport, Université Rennes 2.</span></div></li>
+  </ul>
+  <p style="margin-top:14px"><b>Outils :</b> Python, R, SQL, DuckDB, Databricks, CatBoost, PyTorch, MLflow, FastAPI, React, Unity.</p>
 </section>
 
 <section id="contact">
-  <div class="sec-head"><span class="num">03</span><h2>Contact</h2></div>
-  <p class="bio" style="max-width:60ch">Un projet esport ou sport, une question sur un modèle : écrivez-moi.</p>
-  <div class="links">
-    <a href="mailto:pierre.richer05@gmail.com">pierre.richer05@gmail.com</a>
-    <a href="https://github.com/PierreSMC">GitHub</a>
-  </div>
+  <h2>Contact</h2>
+  <p>Pour un projet esport ou sport : <a href="mailto:pierre.richer05@gmail.com">pierre.richer05@gmail.com</a>. Mon code est sur <a href="https://github.com/PierreSMC">GitHub</a>.</p>
 </section>
 
 <footer>
-  <span>Pierre Richer · 2026</span>
+  <span>Pierre Richer, 2026</span>
   <span>Certains projets sont sous accord de confidentialité : aucune donnée réelle n'y est publiée.</span>
 </footer>
 
