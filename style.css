@@ -90,6 +90,7 @@ figcaption{color:var(--mute);font-size:16.5px;margin-top:8px}
 .key{margin:0 0 1em}
 .quote{border-left:3px solid var(--line);padding-left:14px;color:var(--soft)}
 .note{color:var(--mute);font-size:16.5px}
+.confid{border-left:3px solid var(--line);padding:4px 0 4px 16px;color:var(--soft);font-size:17px;margin:18px 0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
 table.cmp{width:100%;border-collapse:collapse;font-size:17px;margin:6px 0}
 table.cmp th{text-align:left;font-weight:700;border-bottom:1px solid var(--ink);padding:6px 10px 6px 0}
