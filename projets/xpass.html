@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XPass : noter chaque passe possible · Pierre Richer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+  <a class="name" href="../index.html">Pierre Richer</a>
+  <ul><li><a href="../index.html#projets">Projets</a></li><li><a href="../autres-projets.html">Autres projets</a></li><li><a href="../index.html#apropos">À propos</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+</header>
+
+<div class="case-hero">
+  <a class="back" href="../index.html#projets">← Tous les projets</a>
+  <p class="meta"><span class="badge grey">Projet universitaire</span>Master 2</p>
+  <h1>XPass : combien vaut une passe, et quelle était la meilleure ?</h1>
+  <p class="lead">Les expected goals disent si un tir était une bonne occasion. XPass fait la même chose pour les passes : à partir de la position de tous les joueurs, il note le risque et la valeur de chaque passe possible, à chaque instant.</p>
+  <dl class="facts">
+    <div><dt>Données</dt><dd>France – Maroc, tracking Footovision</dd></div>
+    <div><dt>Cadre</dt><dd>Projet de master 2</dd></div>
+    <div><dt>Outils</dt><dd>Python, Plotly</dd></div>
+    <div><dt>Sortie</dt><dd>Un score par passe et par joueur</dd></div>
+  </dl>
+</div>
+
+<div class="case-section">
+  <h2>Le problème</h2>
+  <div>
+    <p>Les statistiques de passes classiques comptent les réussites. Elles récompensent la passe en retrait facile autant que la passe qui casse deux lignes, et ne disent rien des options que le joueur n'a pas choisies.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Les données</h2>
+  <div>
+    <p>Données de tracking du match France – Maroc fournies par Footovision : la position des 22 joueurs et du ballon à chaque image, issue de computer vision.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>La méthode</h2>
+  <div>
+    <p>Au moment de chaque passe, chacun des <strong>10 coéquipiers</strong> est une option. Pour chacune, 15 à 20 composantes sont mesurées à partir des positions. Elles sont combinées en deux scores : la <strong>probabilité de réussite</strong> de la passe et la <strong>valeur ajoutée</strong> si elle réussit (gain de menace). La meilleure option est celle qui équilibre les deux. <span class="gap">À préciser : 2 ou 3 exemples de composantes, et comment elles sont combinées.</span></p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Les résultats</h2>
+  <div>
+    <figure class="wide" style="margin-top:0">
+      <img src="../images/xpass-joueurs.png" alt="Nuage de points : efficacité moyenne des passes contre probabilité de réussite, par joueur" loading="lazy">
+      <figcaption>Chaque point est un joueur : en abscisse la valeur ajoutée moyenne de ses passes, en ordonnée leur probabilité de réussite moyenne. Gardiens et latéraux (Lloris, Bounou, Hakimi) jouent sûr et utile ; les attaquants (Giroud, En-Nesyri) tentent des passes plus risquées et moins rentables.</figcaption>
+    </figure>
+    <div class="slot" style="min-height:200px"><span><b>Visuel idéal, à créer</b>Une image du terrain au moment d'une passe, avec les 10 options notées et la meilleure en surbrillance.</span></div>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Limites et suite</h2>
+  <div>
+    <p>Un seul match analysé : les scores ne sont pas encore comparables d'un match à l'autre. L'étape suivante serait d'apprendre les poids des composantes sur des centaines de matchs plutôt que de les fixer.</p>
+  </div>
+</div>
+
+<footer>
+  <a href="arbitres-vr.html">← L'arbitre au cœur du match</a>
+  <a href="../autres-projets.html">Autres projets →</a>
+</footer>
+</div>
+</body>
+</html>

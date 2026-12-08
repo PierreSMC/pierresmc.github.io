@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejouer un match depuis les yeux de l'arbitre · Pierre Richer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+  <a class="name" href="../index.html">Pierre Richer</a>
+  <ul><li><a href="../index.html#projets">Projets</a></li><li><a href="../autres-projets.html">Autres projets</a></li><li><a href="../index.html#apropos">À propos</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+</header>
+
+<div class="case-hero">
+  <a class="back" href="../index.html#projets">← Tous les projets</a>
+  <p class="meta"><span class="badge grey">Stage · Wak'a</span>Master 1 · 2025 · 6 semaines</p>
+  <h1>Rejouer un vrai match pour entraîner l'œil de l'arbitre</h1>
+  <p class="lead">Les arbitres se forment surtout avec de la théorie et de la vidéo après le match. J'ai reconstitué des matchs professionnels à partir de données de tracking, pour qu'un arbitre puisse revivre une action, choisir son placement et vérifier ce qu'il aurait vu.</p>
+  <dl class="facts">
+    <div><dt>Rôle</dt><dd>Données, prototype et entretiens</dd></div>
+    <div><dt>Entreprise</dt><dd>Wak'a, technologies immersives pour le sport</dd></div>
+    <div><dt>Outils</dt><dd>Python, Unity, données de tracking</dd></div>
+    <div><dt>Validation</dt><dd>8 experts de l'arbitrage interrogés</dd></div>
+  </dl>
+</div>
+
+<figure class="wide" style="margin-top:8px">
+  <img src="../images/arbitre-unity.png" alt="Prototype Unity : match rejoué en 2D vu du dessus, joueurs rouges et bleus, arbitre en blanc" loading="lazy">
+  <figcaption>Le prototype : 22 joueurs, l'arbitre et le ballon rejoués à vitesse réelle, orientation des hanches, choix de la minute et de la vitesse de lecture. <a href="#" title="À compléter">Voir la démo vidéo sur LinkedIn →</a></figcaption>
+</figure>
+
+<div class="case-section">
+  <h2>Le problème</h2>
+  <div>
+    <p>Un arbitre doit voir la bonne zone au bon moment, en courant à haute intensité : à près de 90 % de la fréquence cardiaque maximale, les erreurs de jugement sont multipliées par quatre (McEwan et al., 2024). Pourtant, impossible de s'entraîner en conditions de match sans mobiliser 22 joueurs. La formation reste donc théorique, et la vidéo montre ce qu'a vu la caméra, pas ce qu'a vu l'arbitre.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Les données</h2>
+  <div>
+    <p>Données de tracking produites par computer vision à partir de vidéos de matchs professionnels : position de chaque joueur, de l'arbitre et du ballon, <strong>10 à 25 fois par seconde</strong>, avec vitesses, accélérations et orientation de la tête, des épaules et des hanches.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>La réalisation</h2>
+  <div>
+    <ul>
+      <li><strong>Traitement :</strong> un script Python convertit les fichiers bruts (un bloc JSON par image) en un tableau propre, une ligne par joueur et par image.</li>
+      <li><strong>Rejeu :</strong> dans Unity, chaque joueur devient un point coloré par équipe, l'arbitre est mis en évidence, le ballon suit sa trajectoire réelle, et l'orientation des hanches s'affiche sous forme de pieds.</li>
+      <li><strong>Outil :</strong> lecture continue ou image par image, retour arrière, choix de la minute et de la vitesse.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Ce qu'en disent les experts</h2>
+  <div>
+    <p>Prototype présenté à <strong>3 arbitres professionnels, 4 analystes vidéo professionnels et au directeur de l'arbitrage français</strong>, ainsi qu'à des chercheurs en sciences du sport.</p>
+    <p class="quote"><b>Amaury Delerue</b>, manager-instructeur des arbitres professionnels : une avancée concrète pour l'entraînement visuo-attentionnel des arbitres.</p>
+    <p class="quote"><b>François Boukidian</b>, arbitre professionnel : la formation actuelle est trop théorique ; l'outil servirait aux arbitres centraux comme aux assistants.</p>
+    <p class="quote"><b>Géraldine Rix-Lièvre</b>, enseignante-chercheuse en STAPS : l'intérêt pédagogique de voir le match depuis la position de l'arbitre.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Les usages visés</h2>
+  <div>
+    <ul>
+      <li>Revivre une action litigieuse et prendre sa décision, puis en débattre en groupe.</li>
+      <li>Partir d'un coup de pied arrêté et suivre l'action sans savoir où et quand la faute arrivera : l'arbitre était-il bien placé pour la voir ?</li>
+      <li>Analyser après le match les déplacements et la prise d'information d'un arbitre.</li>
+    </ul>
+    <p><a class="more" href="https://docs.google.com/document/d/1a3dWPCRPy3iH0AIxz2QUNmvr-ogwLEJdie0-1G1HPnI/edit?usp=sharing">Lire le mémoire →</a></p>
+  </div>
+</div>
+
+<footer>
+  <a href="dashboard-traumato.html">← Tableaux de bord épidémiologiques</a>
+  <a href="xpass.html">Projet suivant : XPass →</a>
+</footer>
+</div>
+</body>
+</html>
