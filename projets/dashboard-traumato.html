@@ -18,46 +18,59 @@
 
 <div class="case-hero">
   <a class="back" href="../index.html#projets">← Tous les projets</a>
-  <p class="meta"><span class="badge">En ligne</span>Decathlon <span class="gap">à confirmer</span></p>
-  <h1>Le suivi des blessures de n'importe quel sport, généré automatiquement</h1>
-  <p class="lead">Une application web qui transforme les données de blessures d'un sport en tableau de bord épidémiologique prêt à lire, sans étude manuelle.</p>
+  <p class="meta"><span class="badge">En ligne</span>Decathlon Sportslab · 2026</p>
+  <h1>Savoir où se blessent les sportifs, sans trois mois d'étude</h1>
+  <p class="lead">Une application web qui transforme les réponses à un questionnaire de blessures en tableau de bord épidémiologique complet, pour n'importe quel sport. Les responsables de chaque sport l'utilisent pour comprendre où leurs pratiquants se blessent et concevoir les bonnes protections.</p>
   <dl class="facts">
-    <div><dt>Rôle</dt><dd><span class="gap">à compléter</span></dd></div>
-    <div><dt>Utilisateurs</dt><dd><span class="gap">qui s'en sert ?</span></dd></div>
-    <div><dt>Outils</dt><dd>Python, FastAPI, React <span class="gap">à vérifier</span></dd></div>
+    <div><dt>Rôle</dt><dd>Conçue et développée seul, de A à Z</dd></div>
+    <div><dt>Utilisateurs</dt><dd>Responsables des sports chez Decathlon</dd></div>
+    <div><dt>Outils</dt><dd>Python, FastAPI, React</dd></div>
     <div><dt>Gain</dt><dd>3 mois et plusieurs milliers d'euros par sport</dd></div>
   </dl>
 </div>
 
-<figure class="wide" style="margin-top:8px">
-  <div class="slot" style="min-height:340px"><span><b>Visuel à venir : capture du tableau de bord</b>Avec des données fictives ou floutées. Idéalement deux captures : l'écran où l'on choisit le sport, puis le tableau de bord produit.</span></div>
-</figure>
-
 <div class="case-section">
   <h2>Le problème</h2>
   <div>
-    <p>Pour connaître les blessures typiques d'un sport (lesquelles, à quelle fréquence, chez qui), il fallait jusqu'ici une étude épidémiologique dédiée : environ <strong>trois mois de travail et plusieurs milliers d'euros par sport</strong>. Avec des dizaines de sports à couvrir, impossible de tout suivre.</p>
+    <p>Pour concevoir une genouillère ou une protection d'épaule, il faut d'abord savoir quelles blessures touchent les pratiquants d'un sport, à quelle fréquence et dans quelles situations. Jusqu'ici, chaque sport demandait sa propre étude épidémiologique : environ <strong>trois mois d'analyse et plusieurs milliers d'euros</strong>, à refaire pour chacun des dizaines de sports.</p>
   </div>
 </div>
 
 <div class="case-section">
   <h2>La solution</h2>
   <div>
-    <p>Une application en ligne qui part des déclarations de blessures et produit automatiquement le tableau de bord du sport choisi : incidence, localisation et type des blessures, profils les plus touchés, évolution dans le temps. <span class="gap">À vérifier et compléter : les indicateurs exacts affichés.</span></p>
+    <p>Un questionnaire est envoyé à un grand nombre de sportifs sur leurs blessures. L'application prend le fichier de réponses et produit le tableau de bord en trois étapes :</p>
+    <ul>
+      <li><strong>Étude et données :</strong> on choisit l'étude et on importe le fichier (CSV, Excel ou Google Sheets).</li>
+      <li><strong>Correspondance :</strong> les colonnes du fichier sont associées aux questions attendues, pour que chaque questionnaire, même formulé différemment, alimente le même modèle de tableau de bord.</li>
+      <li><strong>Résultat :</strong> le tableau de bord épidémiologique, archivé et consultable par les autres équipes, avec une base interrogeable.</li>
+    </ul>
+    <figure class="wide">
+      <img src="../images/traumato-generateur.png" alt="Écran du générateur : choix de l'étude, import du fichier, analyse des colonnes" loading="lazy">
+      <figcaption>Première étape du générateur : choisir l'étude et importer les réponses.</figcaption>
+    </figure>
   </div>
 </div>
 
 <div class="case-section">
-  <h2>Les données</h2>
+  <h2>Le résultat</h2>
   <div>
-    <p><span class="gap">À compléter : d'où viennent les déclarations, combien de blessures ou de sports couverts, comment la base est organisée.</span></p>
+    <div class="two" style="gap:28px;align-items:center">
+      <figure style="margin:0;background:#1b2436;border-radius:8px;padding:14px">
+        <img src="../images/traumato-silhouette.png" alt="Silhouette du corps colorée selon la fréquence des blessures par zone" loading="lazy" style="max-height:340px;margin:0 auto">
+      </figure>
+      <div>
+        <p>Parmi les vues produites, une silhouette colore chaque zone du corps selon la fréquence des blessures : en un coup d'œil, un responsable voit où concentrer la protection.</p>
+        <p class="note">Visuel d'exemple : aucune donnée réelle n'est publiée ici.</p>
+      </div>
+    </div>
   </div>
 </div>
 
 <div class="case-section">
   <h2>Ce que ça change</h2>
   <div>
-    <div class="key" style="margin-top:0"><b>3 mois → <span class="gap" style="font-size:.5em">durée</span></b><span>Le suivi d'un nouveau sport ne demande plus d'étude dédiée : plusieurs milliers d'euros économisés par sport, et tous les sports couverts.</span></div>
+    <div class="key" style="margin-top:0"><b>3 mois</b><span>et plusieurs milliers d'euros économisés pour chaque sport : le suivi des blessures n'est plus réservé à quelques sports, il est disponible pour tous.</span></div>
   </div>
 </div>
 

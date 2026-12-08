@@ -25,18 +25,19 @@
     <div><dt>Rôle</dt><dd>Seul data scientist et développeur</dd></div>
     <div><dt>Statut</dt><dd>Bêta fermée, 100 utilisateurs</dd></div>
     <div><dt>Outils</dt><dd>Python, DuckDB, CatBoost GPU, PyTorch, API Riot</dd></div>
-    <div><dt>Résultat</dt><dd>+3 pts de victoire <span class="gap">provisoire</span></dd></div>
+    <div><dt>Résultat</dt><dd>+3 pts de victoire (provisoire)</dd></div>
   </dl>
 </div>
 
-<figure class="wide" style="margin-top:8px">
-  <div class="slot" style="min-height:340px"><span><b>Visuel à venir : GIF ou vidéo de la grille de conseils</b>Une vraie draft, 10 à 20 secondes : le joueur voit les champions classés par chances de victoire à chaque pick.</span></div>
+<figure class="wide" style="margin-top:8px;background:#0e1420;padding:10px">
+  <img src="../images/draft-grille.png" alt="L'application : draft en cours à gauche, champions conseillés classés par chances de victoire à droite" style="border-radius:4px">
+  <figcaption style="color:#a9b0bd">La draft se remplit toute seule dès que la sélection commence ; à droite, les champions conseillés pour le joueur, avec ce qui pèse dans leur score.</figcaption>
 </figure>
 
 <div class="case-section">
   <h2>Le problème</h2>
   <div>
-    <p>Pendant une draft, un joueur a une trentaine de secondes pour choisir parmi plus de 150 champions. Les sites de statistiques lui donnent des taux de victoire moyens, les mêmes pour tout le monde. Les meilleurs modèles publics prédisent le gagnant une fois la draft terminée, quand il est trop tard pour choisir.</p>
+    <p>Pendant une draft, un joueur a une trentaine de secondes pour choisir parmi plus de 170 champions. Les sites de statistiques lui donnent des taux de victoire moyens, les mêmes pour tout le monde. Les meilleurs modèles publics prédisent le gagnant une fois la draft terminée, quand il est trop tard pour choisir.</p>
     <p>La question utile au moment de cliquer est différente : <em>quel champion maximise mes chances, à moi, maintenant, sachant ce qui est déjà choisi et ce qui ne l'est pas encore ?</em></p>
   </div>
 </div>
@@ -69,10 +70,14 @@
   <div>
     <div class="grid3" style="margin-top:0">
       <div><h4>Maîtrise du joueur</h4><p>Parties sur le champion, récence, taux de victoire lissé. Un champion jamais joué coûte en moyenne 3,3 points de victoire.</p></div>
-      <div><h4>Champions proches</h4><p>Un joueur d'Ahri n'arrive pas débutant sur Syndra : une carte de proximité apprise sur des millions de joueurs transfère son expérience.</p></div>
+      <div><h4>Champions proches</h4><p>Un joueur d'Ahri n'arrive pas débutant sur Syndra : une carte de proximité entre champions (ci-dessous) transfère son expérience.</p></div>
       <div><h4>Picks inconnus</h4><p>Un modèle entraîné sur des drafts incomplètes, combiné à des tirages des picks probables, donne une estimation à chaque étape.</p></div>
     </div>
     <p>Compositions (dégâts physiques ou magiques, contrôle, portée), matchups et synergies complètent le tableau : face à une équipe très AD, Malphite gagne 61 % de ses parties, contre 47,6 % sinon. Le modèle final combine CatBoost sur GPU et un réseau de neurones PyTorch, bien calibré (50,10 % de victoires annoncées, 50,14 % observées).</p>
+    <figure class="wide">
+      <img src="../images/draft-carte-champions.png" alt="Carte des 173 champions regroupés en 9 familles d'après leurs données de jeu" loading="lazy">
+      <figcaption>Les 173 champions placés d'après leurs seules données de jeu (portée, dégâts, or, objets, matchups), sans aucune classe donnée par Riot : les familles apparaissent d'elles-mêmes. Cette proximité sert à estimer la maîtrise d'un joueur sur un champion qu'il a peu joué.</figcaption>
+    </figure>
     <p>Une famille de variables n'entre que si elle améliore la validation de façon significative (z ≤ −2) : plusieurs idées séduisantes, comme les statistiques des 7 derniers jours ou l'âge du patch, ont été rejetées ainsi.</p>
   </div>
 </div>
@@ -93,15 +98,15 @@
       </svg>
       <figcaption>Gain du modèle sur une prédiction au hasard (log loss de 0,6931), en millièmes, sur 812 487 drafts du test. Plus la draft avance, plus il en sait.</figcaption>
     </figure>
-    <p><strong>Ce que gagne vraiment un joueur.</strong> Un modèle qui note ses propres conseils se flatte toujours : il choisit le meilleur score parmi 150 champions, donc celui où son erreur est la plus favorable. Le gain réel est donc mesuré sur les vraies victoires des joueurs, par une évaluation de politiques doublement robuste qui corrige le fait que suivre un conseil n'est pas dû au hasard.</p>
-    <div class="key"><b>+3 pts</b><span>de taux de victoire en suivant les conseils <span class="gap">chiffre provisoire : calcul final en cours sur 12,25 M parties, avec sa marge d'erreur</span></span></div>
+    <p><strong>Ce que gagne vraiment un joueur.</strong> Un modèle qui note ses propres conseils se flatte toujours : il choisit le meilleur score parmi plus de 170 champions, donc celui où son erreur est la plus favorable. Le gain réel est donc mesuré sur les vraies victoires des joueurs, par une évaluation de politiques doublement robuste qui corrige le fait que suivre un conseil n'est pas dû au hasard.</p>
+    <div class="key"><b>+3 pts</b><span>de taux de victoire en suivant les conseils. Mesure provisoire : le calcul final sur 12,25 M parties, avec sa marge d'erreur, est en cours.</span></div>
   </div>
 </div>
 
 <div class="case-section">
   <h2>Ce que ça change</h2>
   <div>
-    <p>L'outil est en <strong>bêta fermée auprès de 100 joueurs</strong>, sous la forme d'une application de bureau qui lit la draft en direct et affiche la grille de conseils pendant la sélection. <span class="gap">À compléter : un retour d'utilisateur, ou un chiffre d'usage (drafts conseillées, rétention).</span></p>
+    <p>L'outil est en <strong>bêta fermée auprès de 100 joueurs</strong>, sous la forme d'une application de bureau qui lit la draft en direct et affiche la grille de conseils pendant la sélection.</p>
   </div>
 </div>
 

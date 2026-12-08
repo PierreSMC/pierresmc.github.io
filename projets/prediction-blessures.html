@@ -18,12 +18,12 @@
 
 <div class="case-hero">
   <a class="back" href="../index.html#projets">← Tous les projets</a>
-  <p class="meta"><span class="badge">Mise en production début 2027</span>Data scientist R&amp;D</p>
+  <p class="meta"><span class="badge">Mise en production début 2027</span>Decathlon Sportslab · 2026</p>
   <h1>Prévenir un coureur avant qu'il se blesse</h1>
   <p class="lead">Un modèle qui lit l'historique d'entraînement d'un coureur (charge, intensité, douleurs ressenties) et estime son risque de blessure de surmenage dans les 21 jours qui viennent, pour le prévenir à temps sans l'alerter pour rien.</p>
   <dl class="facts">
-    <div><dt>Contexte</dt><dd>Application de coaching de course à pied</dd></div>
-    <div><dt>Période</dt><dd><span class="gap">dates à compléter</span></dd></div>
+    <div><dt>Rôle</dt><dd>Data scientist, stage de fin d'études</dd></div>
+    <div><dt>Période</dt><dd>Avril – août 2026</dd></div>
     <div><dt>Outils</dt><dd>Python, Databricks, CatBoost, Optuna, SHAP, MLflow</dd></div>
     <div><dt>Données</dt><dd>5 M d'activités réelles</dd></div>
   </dl>
@@ -80,18 +80,28 @@
 </div>
 
 <div class="case-section">
-  <h2>Les résultats</h2>
+  <h2>Ce que montrent les données</h2>
   <div>
-    <div class="slot" style="min-height:220px;margin-bottom:14px"><span><b>Graphique à venir</b>Courbe précision-rappel du modèle face à la fréquence de base, ou importance des variables (SHAP), avec des données agrégées.</span></div>
-    <p><span class="gap">Chiffres illustratifs à fournir, signalés comme fictifs :</span> part des coureurs blessés prévenus à l'avance, délai moyen d'alerte, nombre d'alertes inutiles.</p>
-    <p class="note">Projet sous accord de confidentialité : l'entreprise n'est pas nommée et les chiffres présentés ici sont fictifs, choisis pour illustrer la démarche.</p>
+    <ul>
+      <li><strong>Ceux qui se blessent ne sont pas des débutants.</strong> Ce sont plutôt des coureurs jeunes, rapides, qui s'entraînent plus souvent et plus longtemps que les autres.</li>
+      <li><strong>La douleur est un signal d'alerte.</strong> Une douleur intense déclarée précède nettement la chute du volume d'entraînement : le ressenti du coureur dit des choses que le GPS ne voit pas.</li>
+      <li><strong>Un piège évité.</strong> Une première version paraissait performante parce qu'elle utilisait les données de la séance même où la blessure se déclarait : la fuite a été repérée et corrigée.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>L'objectif d'usage</h2>
+  <div>
+    <p>Dans une application grand public, une fausse alerte coûte cher : le coureur cesse d'y croire. L'objectif fixé privilégie donc la précision : repérer une partie des vraies blessures, mais avec très peu d'alertes inutiles, et assez tôt pour adapter le plan plutôt que d'arrêter de courir.</p>
+    <p class="note">Projet sous accord de confidentialité : l'application n'est pas nommée et aucun résultat chiffré n'est publié.</p>
   </div>
 </div>
 
 <div class="case-section">
   <h2>Ce que ça change</h2>
   <div>
-    <p>Le modèle entre en production dans l'application <strong>début 2027</strong> : les coureurs recevront une alerte quand leur risque monte, avec les signaux qui l'expliquent (charge en hausse, douleurs répétées), pour adapter leur plan avant la blessure.</p>
+    <p>Le modèle entre en production <strong>début 2027</strong> : les coureurs recevront une alerte quand leur risque monte, avec les signaux qui l'expliquent (charge en hausse, douleurs répétées), pour adapter leur plan avant la blessure.</p>
   </div>
 </div>
 

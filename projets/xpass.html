@@ -24,7 +24,7 @@
   <dl class="facts">
     <div><dt>Données</dt><dd>France – Maroc, tracking Footovision</dd></div>
     <div><dt>Cadre</dt><dd>Projet de master 2</dd></div>
-    <div><dt>Outils</dt><dd>Python, Plotly</dd></div>
+    <div><dt>Outils</dt><dd>Python, machine learning, Plotly</dd></div>
     <div><dt>Sortie</dt><dd>Un score par passe et par joueur</dd></div>
   </dl>
 </div>
@@ -46,7 +46,13 @@
 <div class="case-section">
   <h2>La méthode</h2>
   <div>
-    <p>Au moment de chaque passe, chacun des <strong>10 coéquipiers</strong> est une option. Pour chacune, 15 à 20 composantes sont mesurées à partir des positions. Elles sont combinées en deux scores : la <strong>probabilité de réussite</strong> de la passe et la <strong>valeur ajoutée</strong> si elle réussit (gain de menace). La meilleure option est celle qui équilibre les deux. <span class="gap">À préciser : 2 ou 3 exemples de composantes, et comment elles sont combinées.</span></p>
+    <p>Au moment de chaque passe, chacun des <strong>10 coéquipiers</strong> est une option, décrite par 15 à 20 composantes calculées à partir des positions. Trois d'entre elles portent l'essentiel :</p>
+    <div class="grid3" style="margin-top:0">
+      <div><h4>Probabilité de réussite</h4><p>Apprise par un modèle à partir de l'angle de la passe, de sa distance et du nombre d'adversaires sur la trajectoire.</p></div>
+      <div><h4>Adversaires éliminés</h4><p>Combien de joueurs adverses la passe laisse derrière le ballon.</p></div>
+      <div><h4>Gain de menace (xT)</h4><p>De combien la passe rapproche l'équipe d'un but, d'après la valeur des zones du terrain.</p></div>
+    </div>
+    <p>La meilleure passe est celle qui équilibre le risque (probabilité de réussite) et la récompense (adversaires éliminés et gain de menace).</p>
   </div>
 </div>
 
@@ -57,14 +63,13 @@
       <img src="../images/xpass-joueurs.png" alt="Nuage de points : efficacité moyenne des passes contre probabilité de réussite, par joueur" loading="lazy">
       <figcaption>Chaque point est un joueur : en abscisse la valeur ajoutée moyenne de ses passes, en ordonnée leur probabilité de réussite moyenne. Gardiens et latéraux (Lloris, Bounou, Hakimi) jouent sûr et utile ; les attaquants (Giroud, En-Nesyri) tentent des passes plus risquées et moins rentables.</figcaption>
     </figure>
-    <div class="slot" style="min-height:200px"><span><b>Visuel idéal, à créer</b>Une image du terrain au moment d'une passe, avec les 10 options notées et la meilleure en surbrillance.</span></div>
   </div>
 </div>
 
 <div class="case-section">
   <h2>Limites et suite</h2>
   <div>
-    <p>Un seul match analysé : les scores ne sont pas encore comparables d'un match à l'autre. L'étape suivante serait d'apprendre les poids des composantes sur des centaines de matchs plutôt que de les fixer.</p>
+    <p>Un seul match analysé : les scores ne sont pas encore comparables d'un match à l'autre. L'étape suivante serait d'entraîner le modèle et les poids des composantes sur des centaines de matchs.</p>
   </div>
 </div>
 
