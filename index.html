@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pierre Richer, data scientist</title>
 <meta name="description" content="Portfolio de Pierre Richer, data scientist dans le sport : assistant de draft League of Legends, prédiction des blessures, tableaux de bord épidémiologiques, données de tracking football.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,8 +26,13 @@
 <div class="hero">
   <h1>Pierre Richer</h1>
   <p class="role">Data scientist dans le sport, chez Decathlon</p>
-  <p class="bio">Je construis des modèles qui aident à prendre une décision au bon moment : quel champion choisir pendant une draft, quel coureur risque de se blesser, où se blessent les pratiquants d'un sport. Je suis data scientist au Sportslab de Decathlon, diplômé du master Sciences du numérique et du sport de l'école DigiSport, à Rennes.</p>
-  <p class="links"><a href="mailto:pierre.richer05@gmail.com">E-mail</a><a href="https://www.linkedin.com/in/pierre-richer-b0503320b/">LinkedIn</a><a href="https://github.com/PierreSMC">GitHub</a><a href="https://x.com/SmcPedro">X</a></p>
+  <p class="bio">Je construis des modèles qui aident à <b>prendre une décision au bon moment</b> : quel champion choisir pendant une draft, quel coureur risque de se blesser, où se blessent les pratiquants d'un sport. Data scientist au <b>Sportslab de Decathlon</b>, diplômé du master Sciences du numérique et du sport de l'école <b>DigiSport</b>, à Rennes.</p>
+  <div class="icons">
+    <a href="mailto:pierre.richer05@gmail.com" title="E-mail" aria-label="E-mail"><svg viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></a>
+    <a href="https://www.linkedin.com/in/pierre-richer-b0503320b/" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    <a href="https://github.com/PierreSMC" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+    <a href="https://x.com/SmcPedro" title="X" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+  </div>
 </div>
 
 <section id="projets">
@@ -35,7 +43,7 @@
     <div>
       <h3><a href="projets/assistant-draft.html">Assistant de draft League of Legends</a></h3>
       <p class="meta">Projet personnel, 2026. Bêta auprès de 100 joueurs.</p>
-      <p>Pendant la sélection des champions, l'outil classe chaque champion possible selon les chances de victoire du joueur, en tenant compte de son historique, des synergies et des picks encore inconnus. Entraîné sur 12,25 millions de parties classées. Les joueurs qui suivent ses conseils gagnent <b>3 points de taux de victoire</b> de plus (mesure provisoire).</p>
+      <p class="summary">Recommande à chaque pick le champion qui maximise les chances de victoire du joueur. Entraîné sur <b>12,25 millions de parties</b>, il apporte <b>+3 points de taux de victoire</b> (mesure provisoire).</p>
       <p class="tools">Python, DuckDB, CatBoost, PyTorch, API Riot</p>
       <a href="projets/assistant-draft.html">Lire l'étude de cas</a>
     </div>
@@ -45,8 +53,8 @@
     <a class="thumb" href="projets/prediction-blessures.html"><img src="images/blessures-cadrage.svg" alt="Schéma : historique d'entraînement, séance analysée, puis période de 21 jours avant une blessure"></a>
     <div>
       <h3><a href="projets/prediction-blessures.html">Prédire les blessures en course à pied</a></h3>
-      <p class="meta">Decathlon Sportslab, depuis 2026. Mise en production début 2027.</p>
-      <p>Un modèle qui lit l'historique d'un coureur (charge, intensité, douleurs déclarées) pour le prévenir avant une blessure de surmenage. Construit sur <b>5 millions d'activités</b> réelles d'une application de course à pied.</p>
+      <p class="meta">Decathlon Sportslab, depuis 2026.</p>
+      <p class="summary">Prévenir un coureur <b>avant une blessure de surmenage</b>, à partir de <b>5 millions d'activités</b> réelles. <b>Mise en production début 2027.</b></p>
       <p class="tools">Python, Databricks, CatBoost, Optuna, SHAP, MLflow</p>
       <a href="projets/prediction-blessures.html">Lire l'étude de cas</a>
     </div>
@@ -57,7 +65,7 @@
     <div>
       <h3><a href="projets/dashboard-traumato.html">Tableaux de bord épidémiologiques automatiques</a></h3>
       <p class="meta">Decathlon Sportslab, 2026. En ligne.</p>
-      <p>Une application web qui transforme un questionnaire de blessures en tableau de bord épidémiologique, pour n'importe quel sport. Elle remplace une étude qui coûtait <b>3 mois et plusieurs milliers d'euros</b> par sport.</p>
+      <p class="summary">Une application web qui génère le suivi des blessures de <b>n'importe quel sport</b>. Elle économise <b>3 mois et plusieurs milliers d'euros</b> par sport.</p>
       <p class="tools">Python, FastAPI, React</p>
       <a href="projets/dashboard-traumato.html">Lire l'étude de cas</a>
     </div>
@@ -67,30 +75,30 @@
     <a class="thumb" href="projets/arbitres-vr.html"><img src="images/arbitre-unity.png" alt="Prototype Unity : un match rejoué en 2D vu du dessus"></a>
     <div>
       <h3><a href="projets/arbitres-vr.html">Rejouer un match pour former les arbitres</a></h3>
-      <p class="meta">Stage chez Wak'a, master 1, 2025.</p>
-      <p>Des matchs professionnels reconstitués à partir de données de tracking, pour qu'un arbitre revive une action et vérifie ce qu'il aurait vu. Prototype présenté à <b>8 experts</b>, dont le directeur de l'arbitrage français.</p>
+      <p class="meta">Stage chez Wak'a, 2025.</p>
+      <p class="summary">Des matchs professionnels <b>reconstitués à partir de données de tracking</b>. Prototype présenté à <b>8 experts</b>, dont le directeur de l'arbitrage français.</p>
       <p class="tools">Python, Unity, données de tracking</p>
       <a href="projets/arbitres-vr.html">Lire l'étude de cas</a>
     </div>
   </article>
 
   <article class="project">
-    <a class="thumb" href="projets/xpass.html"><img src="images/xpass-joueurs.png" alt="Efficacité des passes contre probabilité de réussite, par joueur" style="object-fit:contain"></a>
+    <a class="thumb" href="projets/xpass.html"><img src="images/xpass-joueurs.png" alt="Efficacité des passes contre probabilité de réussite, par joueur"></a>
     <div>
       <h3><a href="projets/xpass.html">XPass : la valeur de chaque passe</a></h3>
       <p class="meta">Projet universitaire, master 2.</p>
-      <p>L'équivalent des expected goals pour les passes : à chaque passe, les <b>10 options</b> possibles sont notées selon leur risque et leur valeur, à partir des données de tracking d'un France-Maroc.</p>
+      <p class="summary">L'équivalent des expected goals pour les passes : à chaque passe, les <b>10 options possibles</b> sont notées selon leur <b>risque et leur valeur</b>.</p>
       <p class="tools">Python, machine learning, Plotly</p>
       <a href="projets/xpass.html">Lire l'étude de cas</a>
     </div>
   </article>
 
   <article class="project">
-    <a class="thumb" href="projets/football-manager.html"><img src="images/fm-attributs.svg" alt="Les trois attributs qui pèsent le plus sur la note : détente verticale, vitesse, accélération" style="object-fit:contain"></a>
+    <a class="thumb" href="projets/football-manager.html"><img src="images/fm-attributs.svg" alt="Les trois attributs qui pèsent le plus sur la note : détente verticale, vitesse, accélération"></a>
     <div>
-      <h3><a href="projets/football-manager.html">Les attributs qui comptent vraiment sur Football Manager</a></h3>
+      <h3><a href="projets/football-manager.html">Les attributs qui comptent sur Football Manager</a></h3>
       <p class="meta">Projet personnel.</p>
-      <p>Une random forest entraînée sur <b>10 saisons</b> et tous les joueurs des 5 grands championnats mesure le poids réel de chaque attribut dans le moteur du jeu. Résultat : le physique domine, avec la détente verticale, la vitesse et l'accélération en tête.</p>
+      <p class="summary">Le poids réel de chaque attribut dans le moteur du jeu, mesuré sur <b>10 saisons</b> des 5 grands championnats. <b>Le physique domine.</b></p>
       <p class="tools">Python, scikit-learn</p>
       <a href="projets/football-manager.html">Lire l'étude de cas</a>
     </div>
@@ -102,19 +110,24 @@
 <section id="parcours">
   <h2>Parcours</h2>
   <ul class="cv">
-    <li><span class="when">Depuis 2026</span><div><b>Assistant de draft League of Legends</b><br><span>Projet personnel, bêta auprès de 100 joueurs.</span></div></li>
-    <li><span class="when">Depuis septembre 2026</span><div><b>Data scientist, Decathlon Sportslab (CDD)</b><br><span>Prédiction des blessures, générateur de tableaux de bord épidémiologiques.</span></div></li>
-    <li><span class="when">Avril à août 2026</span><div><b>Data scientist, Decathlon Sportslab (stage)</b><br><span>Stage de fin d'études sur la prévention des blessures en course à pied.</span></div></li>
-    <li><span class="when">Avril à juin 2025</span><div><b>Data analyst, Wak'a (stage)</b><br><span>Technologies immersives pour le sport.</span></div></li>
-    <li><span class="when">2024 à 2026</span><div><b>Master Sciences du numérique et du sport, parcours Data</b><br><span>École DigiSport, Université Rennes 2.</span></div></li>
+    <li><img class="logo" src="images/logos/decathlon.png" alt="Decathlon"><div><span class="when">Depuis septembre 2026</span><b>Data scientist (CDD), Decathlon Sportslab</b><br><span>Prédiction des blessures, générateur de tableaux de bord épidémiologiques.</span></div></li>
+    <li><img class="logo" src="images/logos/decathlon.png" alt="Decathlon"><div><span class="when">Avril à août 2026</span><b>Data scientist (stage), Decathlon Sportslab</b><br><span>Stage de fin d'études sur la prévention des blessures en course à pied.</span></div></li>
+    <li><img class="logo" src="images/logos/waka.png" alt="Wak'a"><div><span class="when">Avril à juin 2025</span><b>Data analyst (stage), Wak'a</b><br><span>Technologies immersives pour le sport.</span></div></li>
+    <li><img class="logo" src="images/logos/digisport.png" alt="DigiSport"><div><span class="when">2024 à 2026</span><b>Master Sciences du numérique et du sport, parcours Data</b><br><span>École DigiSport, Université Rennes 2.</span></div></li>
+    <li><span class="logo-text">UBS</span><div><span class="when">2022 à 2023</span><b>Licence Mathématiques et statistiques</b><br><span>Université Bretagne Sud, Vannes.</span></div></li>
+    <li><img class="logo" src="images/logos/unicaen.png" alt="Université de Caen"><div><span class="when">2020 à 2022</span><b>DUT Statistique et informatique décisionnelle</b><br><span>IUT de Lisieux, Université de Caen.</span></div></li>
   </ul>
-  <p style="margin-top:14px">J'ai aussi créé un <a href="https://x.com/SmcPedro">compte X</a>, suivi par 5 000 personnes, où j'analysais le marché des transferts de FIFA Ultimate Team : lecture des courbes de prix et conseils d'achat-revente.</p>
+  <p style="margin-top:18px">J'ai aussi créé un <a href="https://x.com/SmcPedro">compte X</a> suivi par <b>5 000 personnes</b>, où j'analysais le marché des transferts de FIFA Ultimate Team.</p>
   <p><b>Outils :</b> Python, R, SQL, DuckDB, Databricks, CatBoost, PyTorch, MLflow, FastAPI, React, Unity.</p>
 </section>
 
 <section id="contact">
   <h2>Contact</h2>
-  <p>Pour un projet ou des questions : <a href="mailto:pierre.richer05@gmail.com">pierre.richer05@gmail.com</a>. Vous pouvez aussi me trouver sur <a href="https://www.linkedin.com/in/pierre-richer-b0503320b/">LinkedIn</a> et <a href="https://github.com/PierreSMC">GitHub</a>.</p>
+  <div class="icons">
+    <a href="mailto:pierre.richer05@gmail.com" title="E-mail" aria-label="E-mail"><svg viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></a>
+    <a href="https://www.linkedin.com/in/pierre-richer-b0503320b/" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    <a href="https://github.com/PierreSMC" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+  </div>
 </section>
 
 <footer>
