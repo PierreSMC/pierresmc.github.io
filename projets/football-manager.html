@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les attributs qui comptent vraiment sur Football Manager | Pierre Richer</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+  <a class="name" href="../index.html">Pierre Richer</a>
+  <ul><li><a href="../index.html#projets">Projets</a></li><li><a href="../autres-projets.html">Autres projets</a></li><li><a href="../index.html#parcours">Parcours</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+</header>
+
+<div class="case-hero">
+  <a class="back" href="../index.html#projets">Retour aux projets</a>
+  <p class="meta">Projet personnel</p>
+  <h1>Les attributs qui comptent vraiment sur Football Manager</h1>
+  <p class="lead">Football Manager décrit chaque joueur par une quarantaine d'attributs notés de 1 à 20. Lesquels font réellement les bons joueurs dans le moteur du jeu, et avec quel poids ? J'ai entraîné un modèle sur dix saisons simulées pour le mesurer.</p>
+  <dl class="facts">
+    <div><dt>Données</dt><dd>10 saisons, tous les joueurs des 5 grands championnats</dd></div>
+    <div><dt>Modèle</dt><dd>Random forest</dd></div>
+    <div><dt>Qualité</dt><dd>AUC d'environ 0,78</dd></div>
+    <div><dt>Outils</dt><dd>Python, scikit-learn</dd></div>
+  </dl>
+</div>
+
+<div class="case-section">
+  <h2>Le problème</h2>
+  <div>
+    <p>Dans le jeu, les attributs affichés ne pèsent pas tous pareil : certains comptent beaucoup plus que d'autres dans le moteur de match. Les joueurs le sentent, mais c'est rarement mesuré. Recruter sur les mauvais attributs, c'est payer cher des joueurs qui ne rendent pas sur le terrain.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Les données</h2>
+  <div>
+    <p>Dix saisons jouées dans le jeu, avec à chaque fois tous les joueurs des cinq grands championnats : leurs attributs techniques, mentaux et physiques, leur personnalité, leur âge, leur valeur, et la note moyenne obtenue en fin de saison.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>La méthode</h2>
+  <div>
+    <p>Une random forest apprend à reconnaître, à partir de ses attributs, un joueur qui finit la saison avec une bonne note. Le modèle atteint une AUC d'environ 0,78 : les attributs expliquent une bonne part de la performance, le reste dépend du contexte (équipe, tactique, temps de jeu). L'importance de chaque attribut dans le modèle donne ensuite son poids réel dans le jeu.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Le résultat</h2>
+  <div>
+    <p>Le classement des attributs les plus « méta », c'est-à-dire ceux qui pèsent le plus sur la note d'un joueur :</p>
+    <ol>
+      <li><b>Détente verticale</b></li>
+      <li><b>Vitesse</b></li>
+      <li><b>Accélération</b></li>
+    </ol>
+    <p>Les trois premiers sont physiques : le moteur du jeu récompense davantage l'athlétisme que la technique pure. C'est une information directement utilisable pour recruter, en ciblant les joueurs forts sur ces attributs et donc sous-cotés par le marché du jeu.</p>
+  </div>
+</div>
+
+<div class="case-section">
+  <h2>Limites</h2>
+  <div>
+    <p>Le classement vaut pour une version du jeu : chaque nouvelle édition modifie le moteur de match, et le modèle doit être réentraîné. L'importance d'un attribut dans une random forest mesure son poids dans le modèle, pas une causalité.</p>
+  </div>
+</div>
+
+<footer>
+  <a href="xpass.html">Précédent : XPass</a>
+  <a href="../autres-projets.html">Autres projets</a>
+</footer>
+</div>
+</body>
+</html>
